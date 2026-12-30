@@ -1,0 +1,658 @@
+[WARN] The "pnpm" field in package.json is no longer read by pnpm. The following keys were ignored: "pnpm.overrides", "pnpm.peerDependencyRules". See https://pnpm.io/settings for the new home of each setting.
+? Verifying lockfile against supply-chain policies (1475 entries)...
+Lockfile is up to date, resolution step is skipped
+Progress: resolved 1, reused 0, downloaded 0, added 0
+Packages: +1300
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Progress: resolved 1300, reused 0, downloaded 0, added 0
+Progress: resolved 1300, reused 1, downloaded 0, added 0
+Progress: resolved 1300, reused 6, downloaded 0, added 0
+[WARN] GET https://registry.npmjs.org/@babel%2Fhelpers error (ECONNRESET). Will retry in 10 seconds. 3 retries left.
+[WARN] GET https://registry.npmjs.org/@babel%2Fparser error (ECONNRESET). Will retry in 10 seconds. 3 retries left.
+Progress: resolved 1300, reused 8, downloaded 0, added 0
+[WARN] GET https://registry.npmjs.org/@cloudflare%2Fworkerd-windows-64 error (ECONNRESET). Will retry in 10 seconds. 3 retries left.
+[WARN] GET https://registry.npmjs.org/@cloudflare%2Fworkerd-darwin-64 error (ECONNRESET). Will retry in 10 seconds. 3 retries left.
+[WARN] GET https://registry.npmjs.org/@cloudflare%2Fworkerd-linux-arm64 error (UND_ERR_SOCKET). Will retry in 10 seconds. 3 retries left.
+[WARN] GET https://registry.npmjs.org/@cloudflare%2Fworkerd-darwin-arm64 error (ECONNRESET). Will retry in 10 seconds. 3 retries left.
+[WARN] GET https://registry.npmjs.org/@cloudflare%2Fworkerd-linux-64 error (ECONNRESET). Will retry in 10 seconds. 3 retries left.
+[WARN] GET https://registry.npmjs.org/@codemirror%2Fautocomplete error (ECONNRESET). Will retry in 10 seconds. 3 retries left.
+[WARN] GET https://registry.npmjs.org/@cloudflare%2Fworkers-types error (ECONNRESET). Will retry in 10 seconds. 3 retries left.
+[WARN] GET https://registry.npmjs.org/@cloudflare%2Fvite-plugin error (ECONNRESET). Will retry in 10 seconds. 3 retries left.
+[WARN] GET https://registry.npmjs.org/@babel%2Fruntime error (ECONNRESET). Will retry in 10 seconds. 3 retries left.
+[WARN] GET https://registry.npmjs.org/@codemirror%2Flang-cpp error (ECONNRESET). Will retry in 10 seconds. 3 retries left.
+[WARN] GET https://registry.npmjs.org/@blitz%2Feslint-plugin error (ECONNRESET). Will retry in 10 seconds. 3 retries left.
+[WARN] GET https://registry.npmjs.org/@cloudflare%2Funenv-preset error (ECONNRESET). Will retry in 10 seconds. 3 retries left.
+[WARN] GET https://registry.npmjs.org/@cloudflare%2Fkv-asset-handler error (ECONNRESET). Will retry in 10 seconds. 3 retries left.
+[WARN] GET https://registry.npmjs.org/@bufbuild%2Fprotobuf error (ECONNRESET). Will retry in 10 seconds. 3 retries left.
+Progress: resolved 1300, reused 11, downloaded 0, added 0
+[WARN] Request took 34663ms: https://registry.npmjs.org/@babel%2Fhelper-globals
+Progress: resolved 1300, reused 12, downloaded 0, added 0
+[WARN] Request took 34873ms: https://registry.npmjs.org/@antfu%2Finstall-pkg
+[WARN] Request took 34880ms: https://registry.npmjs.org/@bcoe%2Fv8-coverage
+[WARN] Request took 35053ms: https://registry.npmjs.org/@adobe%2Fcss-tools
+[WARN] Request took 35015ms: https://registry.npmjs.org/@bjorn3%2Fbrowser_wasi_shim
+[WARN] Request took 35199ms: https://registry.npmjs.org/@babel%2Fhelper-string-parser
+[WARN] Request took 35267ms: https://registry.npmjs.org/@babel%2Fhelper-validator-option
+[WARN] Request took 35339ms: https://registry.npmjs.org/@babel%2Fhelper-validator-identifier
+Progress: resolved 1300, reused 16, downloaded 0, added 0
+[WARN] Request took 37140ms: https://registry.npmjs.org/@babel%2Fhelper-module-imports
+[WARN] Request took 37232ms: https://registry.npmjs.org/@babel%2Fcode-frame
+[WARN] Request took 37603ms: https://registry.npmjs.org/@babel%2Ftemplate
+Progress: resolved 1300, reused 17, downloaded 0, added 0
+[WARN] Request took 37953ms: https://registry.npmjs.org/@babel%2Fcompat-data
+[WARN] Request took 37978ms: https://registry.npmjs.org/@babel%2Fhelper-module-transforms
+[WARN] Request took 38197ms: https://registry.npmjs.org/@babel%2Fgenerator
+[WARN] Request took 38200ms: https://registry.npmjs.org/@babel%2Ftraverse
+[WARN] Request took 38305ms: https://registry.npmjs.org/@ai-sdk%2Fmcp
+[WARN] Request took 38499ms: https://registry.npmjs.org/@ai-sdk%2Fprovider-utils
+[WARN] Request took 38548ms: https://registry.npmjs.org/@ai-sdk%2Fdeepseek
+[WARN] Request took 38617ms: https://registry.npmjs.org/@ai-sdk%2Fopenai-compatible
+Progress: resolved 1300, reused 20, downloaded 0, added 0
+[WARN] Request took 39294ms: https://registry.npmjs.org/@ai-sdk%2Ffireworks
+Progress: resolved 1300, reused 25, downloaded 0, added 0
+[WARN] Request took 40549ms: https://registry.npmjs.org/@ai-sdk%2Fanthropic
+Progress: resolved 1300, reused 30, downloaded 0, added 0
+[WARN] Request took 41748ms: https://registry.npmjs.org/@ai-sdk%2Fgoogle
+Progress: resolved 1300, reused 31, downloaded 0, added 0
+Progress: resolved 1300, reused 32, downloaded 0, added 0
+[WARN] Request took 45570ms: https://registry.npmjs.org/@ai-sdk%2Famazon-bedrock
+Progress: resolved 1300, reused 34, downloaded 0, added 0
+[WARN] Tarball download average speed 22 KiB/s (size 236 KiB) is below 50 KiB/s: https://registry.npmjs.org/@ai-sdk/amazon-bedrock/-/amazon-bedrock-5.0.145.tgz (GET)
+Progress: resolved 1300, reused 35, downloaded 0, added 0
+[WARN] Request took 10942ms: https://registry.npmjs.org/@esbuild%2Fandroid-arm
+[WARN] Request took 48907ms: https://registry.npmjs.org/@babel%2Fhelpers
+[WARN] Request took 11260ms: https://registry.npmjs.org/@esbuild%2Fandroid-x64
+[WARN] Request took 49207ms: https://registry.npmjs.org/@cloudflare%2Fkv-asset-handler
+[WARN] Request took 10833ms: https://registry.npmjs.org/@esbuild%2Fsunos-x64
+[WARN] Request took 11338ms: https://registry.npmjs.org/@esbuild%2Flinux-mips64el
+[WARN] Request took 11373ms: https://registry.npmjs.org/@esbuild%2Flinux-ia32
+Progress: resolved 1300, reused 52, downloaded 0, added 0
+Progress: resolved 1300, reused 54, downloaded 0, added 0
+[WARN] Request took 51481ms: https://registry.npmjs.org/@bufbuild%2Fprotobuf
+[WARN] Request took 13884ms: https://registry.npmjs.org/@esbuild%2Flinux-s390x
+Progress: resolved 1300, reused 62, downloaded 0, added 0
+[WARN] Request took 14713ms: https://registry.npmjs.org/@esbuild%2Ffreebsd-arm64
+Progress: resolved 1300, reused 66, downloaded 0, added 0
+[WARN] Request took 54610ms: https://registry.npmjs.org/@babel%2Ftypes
+Progress: resolved 1300, reused 68, downloaded 0, added 0
+[WARN] Request took 16939ms: https://registry.npmjs.org/@esbuild%2Fnetbsd-x64
+[WARN] Request took 55199ms: https://registry.npmjs.org/@cloudflare%2Fworkerd-darwin-arm64
+[WARN] Request took 17343ms: https://registry.npmjs.org/@esbuild%2Flinux-loong64
+[WARN] Request took 55389ms: https://registry.npmjs.org/@babel%2Fparser
+[WARN] Request took 55407ms: https://registry.npmjs.org/@cloudflare%2Fworkers-types
+[WARN] Request took 55437ms: https://registry.npmjs.org/@cloudflare%2Fworkerd-linux-64
+[WARN] Request took 55665ms: https://registry.npmjs.org/@ai-sdk%2Freact
+[WARN] Request took 55691ms: https://registry.npmjs.org/@ai-sdk%2Fprovider
+Progress: resolved 1300, reused 80, downloaded 0, added 0
+Progress: resolved 1300, reused 100, downloaded 0, added 0
+[WARN] Request took 19376ms: https://registry.npmjs.org/@emnapi%2Fcore
+[WARN] Request took 57085ms: https://registry.npmjs.org/@cloudflare%2Fworkerd-darwin-64
+Progress: resolved 1300, reused 182, downloaded 0, added 0
+[WARN] Request took 57776ms: https://registry.npmjs.org/@cloudflare%2Fworkerd-linux-arm64
+[WARN] Request took 20277ms: https://registry.npmjs.org/@esbuild%2Ffreebsd-x64
+Packages are hard linked from the content-addressable store to the virtual store.
+  Content-addressable store is at: C:\Users\Microsoft\AppData\Local\pnpm\store\v11
+  Virtual store is at:             node_modules/.pnpm
+Progress: resolved 1300, reused 216, downloaded 0, added 5
+Progress: resolved 1300, reused 216, downloaded 1, added 23
+Progress: resolved 1300, reused 216, downloaded 1, added 38
+[WARN] Request took 61802ms: https://registry.npmjs.org/@cloudflare%2Fworkerd-windows-64
+Progress: resolved 1300, reused 216, downloaded 1, added 45
+Progress: resolved 1300, reused 216, downloaded 1, added 51
+Progress: resolved 1300, reused 216, downloaded 1, added 52
+[WARN] Request took 10486ms: https://registry.npmjs.org/@oxc-parser%2Fbinding-linux-arm64-musl
+Progress: resolved 1300, reused 216, downloaded 1, added 54
+[WARN] Request took 12135ms: https://registry.npmjs.org/@octokit%2Fendpoint
+[WARN] Request took 11387ms: https://registry.npmjs.org/@oxc-parser%2Fbinding-linux-ppc64-gnu
+[WARN] Request took 12144ms: https://registry.npmjs.org/@octokit%2Fplugin-paginate-rest
+[WARN] Request took 12325ms: https://registry.npmjs.org/@octokit%2Fopenapi-types
+[WARN] Request took 12091ms: https://registry.npmjs.org/@opentelemetry%2Fapi
+[WARN] Request took 10759ms: https://registry.npmjs.org/@oxc-parser%2Fbinding-linux-x64-musl
+Progress: resolved 1300, reused 216, downloaded 1, added 61
+[WARN] Request took 13002ms: https://registry.npmjs.org/@octokit%2Fplugin-rest-endpoint-methods
+[WARN] Request took 13052ms: https://registry.npmjs.org/@octokit%2Frest
+Progress: resolved 1300, reused 216, downloaded 1, added 68
+[WARN] Request took 13936ms: https://registry.npmjs.org/@octokit%2Fgraphql
+[WARN] Request took 69567ms: https://registry.npmjs.org/@cloudflare%2Funenv-preset
+Progress: resolved 1300, reused 216, downloaded 1, added 86
+[WARN] Request took 17992ms: https://registry.npmjs.org/@img%2Fsharp-win32-arm64
+Progress: resolved 1300, reused 216, downloaded 1, added 98
+Progress: resolved 1300, reused 216, downloaded 1, added 103
+[WARN] Request took 11987ms: https://registry.npmjs.org/@parcel%2Fwatcher
+[WARN] Tarball download average speed 0 KiB/s (size 30 KiB) is below 50 KiB/s: https://registry.npmjs.org/@ai-sdk/cerebras/-/cerebras-3.0.94.tgz (GET)
+Progress: resolved 1300, reused 216, downloaded 1, added 115
+[WARN] Request took 19165ms: https://registry.npmjs.org/@napi-rs%2Fwasm-runtime
+[WARN] Request took 11480ms: https://registry.npmjs.org/@radix-ui%2Freact-context
+Progress: resolved 1300, reused 216, downloaded 2, added 128
+[WARN] Request took 35803ms: https://registry.npmjs.org/@esbuild%2Faix-ppc64
+[WARN] Tarball download average speed 13 KiB/s (size 481 KiB) is below 50 KiB/s: https://registry.npmjs.org/@ai-sdk/anthropic/-/anthropic-4.0.106.tgz (GET)
+Progress: resolved 1300, reused 216, downloaded 2, added 136
+Progress: resolved 1300, reused 216, downloaded 3, added 163
+Progress: resolved 1300, reused 216, downloaded 3, added 185
+[WARN] Request took 15825ms: https://registry.npmjs.org/@radix-ui%2Freact-collapsible
+Progress: resolved 1300, reused 216, downloaded 3, added 211
+[WARN] GET https://registry.npmjs.org/@esbuild%2Flinux-ppc64 error (ECONNRESET). Will retry in 10 seconds. 3 retries left.
+Progress: resolved 1300, reused 216, downloaded 3, added 219
+[WARN] Request took 16033ms: https://registry.npmjs.org/@radix-ui%2Freact-label
+[WARN] Request took 12856ms: https://registry.npmjs.org/@radix-ui%2Freact-use-callback-ref
+[WARN] Request took 12651ms: https://registry.npmjs.org/@radix-ui%2Freact-use-rect
+[WARN] Request took 13840ms: https://registry.npmjs.org/@radix-ui%2Freact-primitive
+[WARN] Request took 19378ms: https://registry.npmjs.org/@radix-ui%2Freact-collection
+[WARN] Request took 46023ms: https://registry.npmjs.org/@electron%2Fget
+[WARN] Request took 11270ms: https://registry.npmjs.org/@react-dnd%2Fshallowequal
+[WARN] Request took 12315ms: https://registry.npmjs.org/@react-dnd%2Fasap
+[WARN] Request took 14412ms: https://registry.npmjs.org/@radix-ui%2Freact-switch
+[WARN] Request took 12852ms: https://registry.npmjs.org/@radix-ui%2Frect
+[WARN] Request took 81636ms: https://registry.npmjs.org/@blitz%2Feslint-plugin
+[WARN] Request took 15653ms: https://registry.npmjs.org/@radix-ui%2Freact-scroll-area
+[WARN] Request took 20989ms: https://registry.npmjs.org/@radix-ui%2Freact-id
+[WARN] Request took 29224ms: https://registry.npmjs.org/@openrouter%2Fai-sdk-provider
+[WARN] Request took 17892ms: https://registry.npmjs.org/@radix-ui%2Freact-slot
+[WARN] Request took 17625ms: https://registry.npmjs.org/@radix-ui%2Freact-use-size
+[WARN] Request took 24701ms: https://registry.npmjs.org/@radix-ui%2Freact-context-menu
+[WARN] Request took 13543ms: https://registry.npmjs.org/@remix-run%2Froute-pattern
+[WARN] Request took 20522ms: https://registry.npmjs.org/@radix-ui%2Freact-roving-focus
+[WARN] Request took 25970ms: https://registry.npmjs.org/@radix-ui%2Freact-dialog
+[WARN] Request took 20752ms: https://registry.npmjs.org/@radix-ui%2Freact-tabs
+[WARN] Request took 21171ms: https://registry.npmjs.org/@radix-ui%2Freact-portal
+[WARN] Tarball download average speed 9 KiB/s (size 49 KiB) is below 50 KiB/s: https://registry.npmjs.org/@ai-sdk/fireworks/-/fireworks-3.0.97.tgz (GET)
+Progress: resolved 1300, reused 216, downloaded 4, added 219
+[WARN] Request took 22283ms: https://registry.npmjs.org/@radix-ui%2Freact-use-controllable-state
+[WARN] Request took 34544ms: https://registry.npmjs.org/@octokit%2Fplugin-request-log
+Progress: resolved 1300, reused 216, downloaded 4, added 220
+[WARN] Request took 22755ms: https://registry.npmjs.org/@radix-ui%2Freact-tooltip
+[WARN] Request took 13840ms: https://registry.npmjs.org/@rolldown%2Fbinding-darwin-x64
+[WARN] Request took 29748ms: https://registry.npmjs.org/@radix-ui%2Freact-dismissable-layer
+[WARN] Request took 29800ms: https://registry.npmjs.org/@radix-ui%2Freact-dropdown-menu
+[WARN] Request took 10335ms: https://registry.npmjs.org/@rollup%2Frollup-android-arm-eabi
+[WARN] Request took 14109ms: https://registry.npmjs.org/@rolldown%2Fbinding-linux-arm-gnueabihf
+[WARN] Request took 13377ms: https://registry.npmjs.org/@rolldown%2Fpluginutils
+[WARN] Request took 28338ms: https://registry.npmjs.org/@radix-ui%2Freact-popper
+[WARN] Request took 25733ms: https://registry.npmjs.org/@react-dnd%2Finvariant
+[WARN] Request took 14727ms: https://registry.npmjs.org/@rolldown%2Fbinding-linux-arm64-musl
+[WARN] Tarball download average speed 9 KiB/s (size 127 KiB) is below 50 KiB/s: https://registry.npmjs.org/@ai-sdk/deepseek/-/deepseek-3.0.88.tgz (GET)
+[WARN] Request took 21902ms: https://registry.npmjs.org/@rolldown%2Fbinding-darwin-arm64
+[WARN] Request took 12865ms: https://registry.npmjs.org/@rollup%2Frollup-darwin-arm64
+[WARN] Request took 10906ms: https://registry.npmjs.org/@rollup%2Frollup-linux-arm-gnueabihf
+[WARN] Request took 16657ms: https://registry.npmjs.org/@rolldown%2Fbinding-linux-x64-gnu
+[WARN] Request took 10344ms: https://registry.npmjs.org/@rollup%2Frollup-linux-arm-musleabihf
+[WARN] Request took 31606ms: https://registry.npmjs.org/@radix-ui%2Freact-menu
+[WARN] Request took 10457ms: https://registry.npmjs.org/@rollup%2Frollup-linux-loong64-musl
+[WARN] Request took 11072ms: https://registry.npmjs.org/@rollup%2Frollup-linux-arm64-gnu
+[WARN] Request took 10947ms: https://registry.npmjs.org/@rollup%2Frollup-linux-arm64-musl
+[WARN] Request took 13498ms: https://registry.npmjs.org/@rollup%2Frollup-darwin-x64
+Progress: resolved 1300, reused 216, downloaded 5, added 220
+[WARN] Request took 60877ms: https://registry.npmjs.org/@esbuild%2Flinux-ppc64
+[WARN] Request took 11632ms: https://registry.npmjs.org/@rollup%2Frollup-linux-ppc64-gnu
+Progress: resolved 1300, reused 216, downloaded 5, added 221
+[WARN] Request took 10527ms: https://registry.npmjs.org/@rollup%2Frollup-linux-ppc64-musl
+[WARN] Request took 45307ms: https://registry.npmjs.org/@octokit%2Frequest
+[WARN] Request took 101575ms: https://registry.npmjs.org/@ai-sdk%2Fcerebras
+[WARN] Request took 11479ms: https://registry.npmjs.org/@rollup%2Frollup-linux-s390x-gnu
+[WARN] Request took 10582ms: https://registry.npmjs.org/@rollup%2Frollup-win32-arm64-msvc
+[WARN] Tarball download average speed 0 KiB/s (size 62 KiB) is below 50 KiB/s: https://registry.npmjs.org/@ai-sdk/cohere/-/cohere-4.0.85.tgz (GET)
+[WARN] Request took 17410ms: https://registry.npmjs.org/@rollup%2Frollup-win32-ia32-msvc
+[WARN] Request took 12060ms: https://registry.npmjs.org/@smithy%2Futil-utf8
+[WARN] Request took 72739ms: https://registry.npmjs.org/@esbuild%2Fdarwin-arm64
+[WARN] Request took 56939ms: https://registry.npmjs.org/@noble%2Fhashes
+[WARN] Request took 12317ms: https://registry.npmjs.org/@standard-schema%2Fspec
+[WARN] Request took 14798ms: https://registry.npmjs.org/@shikijs%2Fprimitive
+[WARN] Request took 10489ms: https://registry.npmjs.org/@types%2Faria-query
+[WARN] Request took 10356ms: https://registry.npmjs.org/@types%2Fcacheable-request
+[WARN] Request took 12821ms: https://registry.npmjs.org/@smithy%2Ftypes
+[WARN] Request took 17084ms: https://registry.npmjs.org/@shikijs%2Fcore
+[WARN] Request took 21707ms: https://registry.npmjs.org/@rollup%2Frollup-linux-riscv64-gnu
+[WARN] Request took 12879ms: https://registry.npmjs.org/@speed-highlight%2Fcore
+[WARN] Request took 14262ms: https://registry.npmjs.org/@shikijs%2Ftypes
+[WARN] Request took 13315ms: https://registry.npmjs.org/@smithy%2Feventstream-codec
+[WARN] Request took 17593ms: https://registry.npmjs.org/@rollup%2Frollup-win32-x64-msvc
+[WARN] Request took 14462ms: https://registry.npmjs.org/@shikijs%2Fthemes
+[WARN] Request took 16333ms: https://registry.npmjs.org/@shikijs%2Flangs
+[WARN] Request took 12182ms: https://registry.npmjs.org/@szmarczak%2Fhttp-timer
+[WARN] Request took 11321ms: https://registry.npmjs.org/@tybys%2Fwasm-util
+Progress: resolved 1300, reused 216, downloaded 6, added 221
+[WARN] Request took 15280ms: https://registry.npmjs.org/@sindresorhus%2Fis
+[WARN] Request took 19270ms: https://registry.npmjs.org/@shikijs%2Fengine-oniguruma
+[WARN] Request took 37570ms: https://registry.npmjs.org/@rolldown%2Fbinding-freebsd-x64
+Progress: resolved 1300, reused 216, downloaded 7, added 222
+[WARN] Request took 25423ms: https://registry.npmjs.org/@rollup%2Frollup-linux-riscv64-musl
+[WARN] Request took 34283ms: https://registry.npmjs.org/@rolldown%2Fbinding-win32-arm64-msvc
+[WARN] Request took 16936ms: https://registry.npmjs.org/@stylistic%2Feslint-plugin-ts
+[WARN] Tarball download average speed 10 KiB/s (size 569 KiB) is below 50 KiB/s: https://registry.npmjs.org/@ai-sdk/google/-/google-4.0.122.tgz (GET)
+[WARN] Request took 31821ms: https://registry.npmjs.org/@rollup%2Frollup-android-arm64
+[WARN] Request took 44219ms: https://registry.npmjs.org/@react-router%2Fdev
+Progress: resolved 1300, reused 216, downloaded 8, added 223
+[WARN] Request took 51322ms: https://registry.npmjs.org/@radix-ui%2Freact-popover
+[WARN] Tarball download average speed 31 KiB/s (size 82 KiB) is below 50 KiB/s: https://registry.npmjs.org/@ai-sdk/react/-/react-4.0.180.tgz (GET)
+[WARN] Request took 18134ms: https://registry.npmjs.org/@testing-library%2Fjest-dom
+Progress: resolved 1300, reused 216, downloaded 8, added 224
+[WARN] Request took 39133ms: https://registry.npmjs.org/@rolldown%2Fbinding-linux-x64-musl
+[WARN] Request took 18848ms: https://registry.npmjs.org/@types%2Fchai
+Progress: resolved 1300, reused 216, downloaded 9, added 224
+[WARN] GET https://registry.npmjs.org/@ai-sdk%2Fcohere error (23). Will retry in 10 seconds. 3 retries left.
+[WARN] GET https://registry.npmjs.org/@ai-sdk%2Fgateway error (23). Will retry in 10 seconds. 3 retries left.
+[WARN] GET https://registry.npmjs.org/@ai-sdk%2Fmistral error (23). Will retry in 10 seconds. 3 retries left.
+[WARN] GET https://registry.npmjs.org/@ai-sdk%2Fopenai error (23). Will retry in 10 seconds. 3 retries left.
+[WARN] GET https://registry.npmjs.org/@babel%2Fcore error (23). Will retry in 10 seconds. 3 retries left.
+[WARN] GET https://registry.npmjs.org/@babel%2Fhelper-compilation-targets error (23). Will retry in 10 seconds. 3 retries left.
+[WARN] Request took 40647ms: https://registry.npmjs.org/@rolldown%2Fbinding-wasm32-wasi
+[WARN] Request took 10962ms: https://registry.npmjs.org/@types%2Ffs-extra
+Progress: resolved 1300, reused 216, downloaded 11, added 225
+[WARN] Request took 54312ms: https://registry.npmjs.org/@radix-ui%2Freact-visually-hidden
+[WARN] Request took 31439ms: https://registry.npmjs.org/@rollup%2Frollup-linux-x64-musl
+[WARN] Request took 61367ms: https://registry.npmjs.org/@radix-ui%2Freact-checkbox
+[WARN] Request took 40983ms: https://registry.npmjs.org/@rolldown%2Fbinding-win32-x64-msvc
+[WARN] Request took 55532ms: https://registry.npmjs.org/@radix-ui%2Freact-separator
+[WARN] Request took 51142ms: https://registry.npmjs.org/@react-router%2Fcloudflare
+[WARN] Request took 22540ms: https://registry.npmjs.org/@testing-library%2Freact
+[WARN] Request took 25171ms: https://registry.npmjs.org/@smithy%2Fcore
+[WARN] Request took 60530ms: https://registry.npmjs.org/@radix-ui%2Freact-focus-scope
+[WARN] Request took 84615ms: https://registry.npmjs.org/@esbuild%2Fwin32-ia32
+Progress: resolved 1300, reused 216, downloaded 11, added 227
+[WARN] Request took 23798ms: https://registry.npmjs.org/@testing-library%2Fdom
+[WARN] Request took 62577ms: https://registry.npmjs.org/@radix-ui%2Freact-arrow
+[WARN] Request took 68362ms: https://registry.npmjs.org/@oxc-parser%2Fbinding-linux-arm64-gnu
+[WARN] Request took 51502ms: https://registry.npmjs.org/@react-router%2Fnode
+Progress: resolved 1300, reused 216, downloaded 12, added 228
+[WARN] Tarball download average speed 8 KiB/s (size 32 KiB) is below 50 KiB/s: https://registry.npmjs.org/@codemirror/search/-/search-6.7.2.tgz (GET)
+Progress: resolved 1300, reused 216, downloaded 13, added 228
+Progress: resolved 1300, reused 216, downloaded 14, added 230
+[WARN] Request took 29054ms: https://registry.npmjs.org/@testing-library%2Fuser-event
+[WARN] Tarball download average speed 4 KiB/s (size 12 KiB) is below 50 KiB/s: https://registry.npmjs.org/@radix-ui/react-checkbox/-/react-checkbox-1.4.1.tgz (GET)
+Progress: resolved 1300, reused 216, downloaded 15, added 230
+Progress: resolved 1300, reused 216, downloaded 15, added 231
+[WARN] Request took 10972ms: https://registry.npmjs.org/@typescript%2Ftypescript-aix-ppc64
+[WARN] Request took 11082ms: https://registry.npmjs.org/@unocss%2Fpreset-tagify
+[WARN] Request took 12901ms: https://registry.npmjs.org/@uiw%2Fcodemirror-themes
+[WARN] Request took 14475ms: https://registry.npmjs.org/@unocss%2Fpreset-typography
+[WARN] Request took 14632ms: https://registry.npmjs.org/@unocss%2Ftransformer-attributify-jsx
+Progress: resolved 1300, reused 216, downloaded 16, added 231
+[WARN] Request took 13262ms: https://registry.npmjs.org/@vitest%2Fcoverage-v8
+[WARN] Request took 20711ms: https://registry.npmjs.org/@typescript%2Ftypescript-darwin-arm64
+Progress: resolved 1300, reused 216, downloaded 16, added 232
+[WARN] Request took 13399ms: https://registry.npmjs.org/@ai-sdk%2Fcohere
+[WARN] Request took 13433ms: https://registry.npmjs.org/@vitest%2Fspy
+[WARN] Request took 13243ms: https://registry.npmjs.org/@webcontainer%2Fapi
+[WARN] Request took 14941ms: https://registry.npmjs.org/@babel%2Fcore
+[WARN] Request took 13717ms: https://registry.npmjs.org/@xmldom%2Fxmldom
+Progress: resolved 1300, reused 216, downloaded 17, added 232
+[WARN] Request took 22256ms: https://registry.npmjs.org/@unocss%2Ftransformer-compile-class
+Progress: resolved 1300, reused 216, downloaded 17, added 233
+[WARN] Request took 12928ms: https://registry.npmjs.org/@xterm%2Faddon-web-links
+[WARN] Request took 27739ms: https://registry.npmjs.org/@unocss%2Fcli
+Progress: resolved 1300, reused 216, downloaded 18, added 233
+[WARN] Request took 27651ms: https://registry.npmjs.org/@unocss%2Fpreset-attributify
+Progress: resolved 1300, reused 216, downloaded 18, added 234
+[WARN] Request took 27387ms: https://registry.npmjs.org/@unocss%2Freset
+Progress: resolved 1300, reused 216, downloaded 19, added 234
+[WARN] Request took 11652ms: https://registry.npmjs.org/acorn
+Progress: resolved 1300, reused 216, downloaded 19, added 235
+[WARN] Tarball download average speed 33 KiB/s (size 45 KiB) is below 50 KiB/s: https://registry.npmjs.org/@radix-ui/react-scroll-area/-/react-scroll-area-1.4.0.tgz (GET)
+Progress: resolved 1300, reused 216, downloaded 20, added 235
+[WARN] GET https://registry.npmjs.org/@esbuild%2Fdarwin-x64 error (23). Will retry in 10 seconds. 3 retries left.
+[WARN] GET https://registry.npmjs.org/@esbuild%2Flinux-arm error (23). Will retry in 10 seconds. 3 retries left.
+Progress: resolved 1300, reused 216, downloaded 20, added 236
+[WARN] Request took 35381ms: https://registry.npmjs.org/@unocss%2Finspector
+[WARN] Request took 31439ms: https://registry.npmjs.org/@unocss%2Fvite
+[WARN] Request took 34819ms: https://registry.npmjs.org/@unocss%2Fpreset-wind
+[WARN] Request took 32660ms: https://registry.npmjs.org/@unocss%2Ftransformer-variant-group
+Progress: resolved 1300, reused 216, downloaded 21, added 236
+[WARN] Request took 36434ms: https://registry.npmjs.org/@unocss%2Fpreset-uno
+[WARN] Request took 26000ms: https://registry.npmjs.org/@xterm%2Faddon-fit
+[WARN] Request took 10016ms: https://registry.npmjs.org/assert
+Progress: resolved 1300, reused 216, downloaded 21, added 237
+[WARN] Request took 23013ms: https://registry.npmjs.org/@xterm%2Fxterm
+Progress: resolved 1300, reused 216, downloaded 22, added 237
+Progress: resolved 1300, reused 216, downloaded 22, added 238
+[WARN] GET https://registry.npmjs.org/@cloudflare%2Fvite-plugin error (23). Will retry in 10 seconds. 3 retries left.
+[WARN] Request took 41664ms: https://registry.npmjs.org/@typescript%2Ftypescript-linux-x64
+[WARN] GET https://registry.npmjs.org/@hono%2Fnode-server error (23). Will retry in 10 seconds. 3 retries left.
+[WARN] Request took 34543ms: https://registry.npmjs.org/@ai-sdk%2Fgateway
+[WARN] Request took 11511ms: https://registry.npmjs.org/binaryextensions
+[WARN] Request took 10765ms: https://registry.npmjs.org/bluebird
+[WARN] Request took 45714ms: https://registry.npmjs.org/@unocss%2Fconfig
+[WARN] Request took 47491ms: https://registry.npmjs.org/@unocss%2Fpreset-icons
+[WARN] Request took 45607ms: https://registry.npmjs.org/@unocss%2Frule-utils
+[WARN] Request took 25646ms: https://registry.npmjs.org/app-builder-lib
+[WARN] Request took 13355ms: https://registry.npmjs.org/builder-util-runtime
+[WARN] Request took 10409ms: https://registry.npmjs.org/@esbuild%2Fdarwin-x64
+[WARN] Request took 18834ms: https://registry.npmjs.org/builder-util
+[WARN] GET https://registry.npmjs.org/@playwright%2Ftest error (23). Will retry in 10 seconds. 3 retries left.
+[WARN] Tarball download average speed 8 KiB/s (size 740 KiB) is below 50 KiB/s: https://registry.npmjs.org/@ai-sdk/openai/-/openai-4.0.121.tgz (GET)
+[WARN] Request took 57600ms: https://registry.npmjs.org/@unocss%2Fpreset-mini
+[WARN] Request took 13649ms: https://registry.npmjs.org/colorette
+Progress: resolved 1300, reused 216, downloaded 23, added 238
+Progress: resolved 1300, reused 216, downloaded 23, added 239
+[WARN] Request took 10403ms: https://registry.npmjs.org/date-fns
+[WARN] Request took 25782ms: https://registry.npmjs.org/browserslist
+[WARN] Request took 10976ms: https://registry.npmjs.org/dotenv-expand
+[WARN] Request took 11794ms: https://registry.npmjs.org/domain-browser
+[WARN] Request took 10332ms: https://registry.npmjs.org/editions
+[WARN] Request took 11910ms: https://registry.npmjs.org/dompurify
+[WARN] Request took 46370ms: https://registry.npmjs.org/ai
+[WARN] Request took 66541ms: https://registry.npmjs.org/@unocss%2Fpreset-web-fonts
+[WARN] Tarball download average speed 5 KiB/s (size 30 KiB) is below 50 KiB/s: https://registry.npmjs.org/@radix-ui/react-tooltip/-/react-tooltip-1.4.1.tgz (GET)
+Progress: resolved 1300, reused 216, downloaded 24, added 239
+Progress: resolved 1300, reused 216, downloaded 24, added 240
+[WARN] Request took 19140ms: https://registry.npmjs.org/dedent
+[WARN] Tarball download average speed 9 KiB/s (size 11 KiB) is below 50 KiB/s: https://registry.npmjs.org/@react-router/node/-/node-8.5.1.tgz (GET)
+Progress: resolved 1300, reused 216, downloaded 25, added 240
+[WARN] GET https://registry.npmjs.org/@rolldown%2Fbinding-android-arm64 error (23). Will retry in 10 seconds. 3 retries left.
+Progress: resolved 1300, reused 216, downloaded 25, added 241
+[WARN] Request took 19741ms: https://registry.npmjs.org/dmg-builder
+Progress: resolved 1300, reused 216, downloaded 26, added 241
+[WARN] Request took 16357ms: https://registry.npmjs.org/electron-updater
+[WARN] Request took 17032ms: https://registry.npmjs.org/electron-publish
+[WARN] Request took 17836ms: https://registry.npmjs.org/electron-builder-squirrel-windows
+Progress: resolved 1300, reused 216, downloaded 26, added 242
+[WARN] Request took 54629ms: https://registry.npmjs.org/ajv
+[WARN] GET https://registry.npmjs.org/@rolldown%2Fbinding-linux-arm64-gnu error (23). Will retry in 10 seconds. 3 retries left.
+[WARN] Request took 10223ms: https://registry.npmjs.org/express-rate-limit
+[WARN] Request took 77937ms: https://registry.npmjs.org/@unocss%2Fpreset-wind3
+[WARN] Request took 11264ms: https://registry.npmjs.org/expect-type
+[WARN] Request took 24589ms: https://registry.npmjs.org/electron-log
+[WARN] Request took 31468ms: https://registry.npmjs.org/@cloudflare%2Fvite-plugin
+[WARN] Request took 82346ms: https://registry.npmjs.org/@unocss%2Fcore
+[WARN] Tarball download average speed 11 KiB/s (size 37 KiB) is below 50 KiB/s: https://registry.npmjs.org/@webcontainer/api/-/api-1.6.5-internal.2.tgz (GET)
+Progress: resolved 1300, reused 216, downloaded 27, added 242
+Progress: resolved 1300, reused 216, downloaded 27, added 243
+Progress: resolved 1300, reused 216, downloaded 28, added 243
+Progress: resolved 1300, reused 216, downloaded 28, added 244
+[WARN] Request took 36596ms: https://registry.npmjs.org/detect-libc
+[WARN] Request took 11152ms: https://registry.npmjs.org/html2canvas
+[WARN] Request took 14325ms: https://registry.npmjs.org/hastscript
+[WARN] Request took 39446ms: https://registry.npmjs.org/electron-builder
+[WARN] Request took 15356ms: https://registry.npmjs.org/husky
+[WARN] Request took 10757ms: https://registry.npmjs.org/is-regex
+[WARN] Request took 10095ms: https://registry.npmjs.org/isbot
+[WARN] Tarball download average speed 5 KiB/s (size 601 KiB) is below 50 KiB/s: https://registry.npmjs.org/@modelcontextprotocol/sdk/-/sdk-1.32.2.tgz (GET)
+[WARN] Request took 15139ms: https://registry.npmjs.org/jose
+[WARN] Request took 23946ms: https://registry.npmjs.org/hono
+Progress: resolved 1300, reused 216, downloaded 29, added 244
+[WARN] Request took 18302ms: https://registry.npmjs.org/@rolldown%2Fbinding-linux-arm64-gnu
+Progress: resolved 1300, reused 216, downloaded 29, added 245
+[WARN] Request took 19422ms: https://registry.npmjs.org/istextorbinary
+[WARN] Request took 44653ms: https://registry.npmjs.org/eslint
+[WARN] Request took 18624ms: https://registry.npmjs.org/json-schema-traverse
+[WARN] Request took 12527ms: https://registry.npmjs.org/isbot
+[WARN] GET https://registry.npmjs.org/@typescript-eslint%2Feslint-plugin error (23). Will retry in 10 seconds. 3 retries left.
+[WARN] GET https://registry.npmjs.org/@typescript-eslint%2Fparser error (23). Will retry in 10 seconds. 3 retries left.
+[WARN] GET https://registry.npmjs.org/@typescript-eslint%2Fscope-manager error (23). Will retry in 10 seconds. 3 retries left.
+[WARN] GET https://registry.npmjs.org/@typescript-eslint%2Ftype-utils error (23). Will retry in 10 seconds. 3 retries left.
+[WARN] GET https://registry.npmjs.org/@typescript-eslint%2Ftypes error (23). Will retry in 10 seconds. 3 retries left.
+[WARN] GET https://registry.npmjs.org/@typescript-eslint%2Ftypescript-estree error (23). Will retry in 10 seconds. 3 retries left.
+[WARN] GET https://registry.npmjs.org/@typescript-eslint%2Futils error (23). Will retry in 10 seconds. 3 retries left.
+[WARN] Request took 21713ms: https://registry.npmjs.org/keyv
+[WARN] GET https://registry.npmjs.org/@typescript-eslint%2Fvisitor-keys error (23). Will retry in 10 seconds. 3 retries left.
+[WARN] Request took 38952ms: https://registry.npmjs.org/hash.js
+[WARN] Request took 10302ms: https://registry.npmjs.org/normalize-package-data
+[WARN] GET https://registry.npmjs.org/@unocss%2Fautocomplete error (23). Will retry in 10 seconds. 3 retries left.
+[WARN] Request took 83042ms: https://registry.npmjs.org/chalk
+[WARN] Request took 18730ms: https://registry.npmjs.org/minimatch
+[WARN] GET https://registry.npmjs.org/@unocss%2Ftransformer-directives error (23). Will retry in 10 seconds. 3 retries left.
+[WARN] Request took 36958ms: https://registry.npmjs.org/isomorphic-git
+[WARN] GET https://registry.npmjs.org/@openrouter/ai-sdk-provider/-/ai-sdk-provider-3.1.0.tgz error (23). Will retry in 10 seconds. 3 retries left.
+[WARN] Request took 29886ms: https://registry.npmjs.org/lightningcss-linux-arm64-musl
+[WARN] GET https://registry.npmjs.org/@ai-sdk%2Fmistral error (23). Will retry in 1 minute. 2 retries left.
+[WARN] GET https://registry.npmjs.org/@ai-sdk%2Fopenai error (23). Will retry in 1 minute. 2 retries left.
+[WARN] Request took 14163ms: https://registry.npmjs.org/pretty-format
+[WARN] Request took 92401ms: https://registry.npmjs.org/caniuse-lite
+[WARN] Request took 12585ms: https://registry.npmjs.org/react-toastify
+[WARN] Request took 18862ms: https://registry.npmjs.org/public-encrypt
+[WARN] Request took 10214ms: https://registry.npmjs.org/regjsparser
+[WARN] Request took 35389ms: https://registry.npmjs.org/miniflare
+[WARN] Request took 18679ms: https://registry.npmjs.org/react-remove-scroll-bar
+[WARN] Request took 12903ms: https://registry.npmjs.org/rou3
+[WARN] Request took 17919ms: https://registry.npmjs.org/@unocss%2Fautocomplete
+[WARN] Request took 15337ms: https://registry.npmjs.org/roarr
+[WARN] GET https://registry.npmjs.org/bn.js error (23). Will retry in 10 seconds. 3 retries left.
+[WARN] Request took 13311ms: https://registry.npmjs.org/sass
+[WARN] Request took 22092ms: https://registry.npmjs.org/rolldown
+[WARN] GET https://registry.npmjs.org/bytestreamjs error (23). Will retry in 10 seconds. 3 retries left.
+[WARN] Request took 10639ms: https://registry.npmjs.org/spdx-exceptions
+[WARN] Request took 11899ms: https://registry.npmjs.org/shell-quote
+[WARN] Request took 11930ms: https://registry.npmjs.org/shiki
+[WARN] Request took 19340ms: https://registry.npmjs.org/sass-embedded-linux-musl-riscv64
+[WARN] Request took 39898ms: https://registry.npmjs.org/raw-body
+[WARN] GET https://registry.npmjs.org/@radix-ui/react-tabs/-/react-tabs-1.2.1.tgz error (23). Will retry in 10 seconds. 3 retries left.
+[WARN] Request took 30089ms: https://registry.npmjs.org/@unocss%2Ftransformer-directives
+[WARN] Request took 10923ms: https://registry.npmjs.org/timers-browserify
+[WARN] Request took 132463ms: https://registry.npmjs.org/bytestreamjs
+[WARN] Request took 11229ms: https://registry.npmjs.org/undici
+[WARN] Request took 49638ms: https://registry.npmjs.org/react-router
+[WARN] GET https://registry.npmjs.org/electron-to-chromium error (23). Will retry in 10 seconds. 3 retries left.
+[WARN] GET https://registry.npmjs.org/electron error (23). Will retry in 10 seconds. 3 retries left.
+[WARN] Request took 17857ms: https://registry.npmjs.org/universal-user-agent
+[WARN] Request took 13643ms: https://registry.npmjs.org/workerd
+[WARN] Request took 11482ms: https://registry.npmjs.org/yargs
+[WARN] Request took 23241ms: https://registry.npmjs.org/unocss
+[WARN] Request took 39459ms: https://registry.npmjs.org/simple-get
+[WARN] Tarball download average speed 0 KiB/s (size 9 KiB) is below 50 KiB/s: https://registry.npmjs.org/@radix-ui/react-tabs/-/react-tabs-1.2.1.tgz (GET)
+Progress: resolved 1300, reused 216, downloaded 30, added 245
+[WARN] Request took 12975ms: https://registry.npmjs.org/zod-to-json-schema
+[WARN] GET https://registry.npmjs.org/@playwright%2Ftest error (23). Will retry in 1 minute. 2 retries left.
+Progress: resolved 1300, reused 216, downloaded 31, added 247
+[WARN] GET https://registry.npmjs.org/flatted error (23). Will retry in 10 seconds. 3 retries left.
+[WARN] Request took 34600ms: https://registry.npmjs.org/typescript-eslint
+[WARN] GET https://registry.npmjs.org/form-data error (23). Will retry in 10 seconds. 3 retries left.
+[WARN] GET https://registry.npmjs.org/framer-motion error (23). Will retry in 10 seconds. 3 retries left.
+[WARN] Request took 30171ms: https://registry.npmjs.org/vitest
+[WARN] GET https://registry.npmjs.org/hast-util-raw error (23). Will retry in 10 seconds. 3 retries left.
+[WARN] Request took 77343ms: https://registry.npmjs.org/isomorphic-git
+[WARN] Request took 70894ms: https://registry.npmjs.org/resolve-alpn
+[WARN] Request took 15135ms: https://registry.npmjs.org/@ai-sdk%2Fopenai
+[WARN] Request took 132326ms: https://registry.npmjs.org/flatted
+[WARN] GET https://registry.npmjs.org/@xterm/xterm/-/xterm-6.0.0.tgz error (23). Will retry in 10 seconds. 3 retries left.
+[WARN] GET https://registry.npmjs.org/isexe error (23). Will retry in 10 seconds. 3 retries left.
+[WARN] Request took 42655ms: https://registry.npmjs.org/webcrypto-core
+[WARN] Request took 42037ms: https://registry.npmjs.org/zod
+[WARN] GET https://registry.npmjs.org/ai/-/ai-7.0.176.tgz error (23). Will retry in 10 seconds. 3 retries left.
+[WARN] Request took 71337ms: https://registry.npmjs.org/use-callback-ref
+[WARN] GET https://registry.npmjs.org/playwright-core error (23). Will retry in 10 seconds. 3 retries left.
+[WARN] GET https://registry.npmjs.org/playwright error (23). Will retry in 10 seconds. 3 retries left.
+[WARN] GET https://registry.npmjs.org/pvtsutils error (23). Will retry in 10 seconds. 3 retries left.
+[WARN] GET https://registry.npmjs.org/react-is error (23). Will retry in 10 seconds. 3 retries left.
+[WARN] GET https://registry.npmjs.org/react-refresh error (23). Will retry in 10 seconds. 3 retries left.
+[WARN] GET https://registry.npmjs.org/@typescript-eslint%2Feslint-plugin error (23). Will retry in 1 minute. 2 retries left.
+[WARN] GET https://registry.npmjs.org/@typescript-eslint%2Fparser error (23). Will retry in 1 minute. 2 retries left.
+[WARN] GET https://registry.npmjs.org/@typescript-eslint%2Fscope-manager error (23). Will retry in 1 minute. 2 retries left.
+[WARN] GET https://registry.npmjs.org/read-pkg error (23). Will retry in 10 seconds. 3 retries left.
+[WARN] GET https://registry.npmjs.org/@typescript-eslint%2Ftype-utils error (23). Will retry in 1 minute. 2 retries left.
+[WARN] GET https://registry.npmjs.org/@typescript-eslint%2Ftypes error (23). Will retry in 1 minute. 2 retries left.
+[WARN] GET https://registry.npmjs.org/@typescript-eslint%2Ftypescript-estree error (23). Will retry in 1 minute. 2 retries left.
+[WARN] GET https://registry.npmjs.org/@typescript-eslint%2Futils error (23). Will retry in 1 minute. 2 retries left.
+[WARN] GET https://registry.npmjs.org/@typescript-eslint%2Fvisitor-keys error (23). Will retry in 1 minute. 2 retries left.
+[WARN] GET https://registry.npmjs.org/rehype-raw error (23). Will retry in 10 seconds. 3 retries left.
+[WARN] Request took 49579ms: https://registry.npmjs.org/framer-motion
+[WARN] GET https://registry.npmjs.org/@openrouter/ai-sdk-provider/-/ai-sdk-provider-3.1.0.tgz error (23). Will retry in 1 minute. 2 retries left.
+[WARN] Request took 99823ms: https://registry.npmjs.org/use-sync-external-store
+[WARN] Request took 22630ms: https://registry.npmjs.org/read-pkg
+[WARN] GET https://registry.npmjs.org/wrangler error (23). Will retry in 10 seconds. 3 retries left.
+[WARN] Request took 41180ms: https://registry.npmjs.org/react-refresh
+[WARN] Request took 106082ms: https://registry.npmjs.org/electron-to-chromium
+[WARN] Request took 51311ms: https://registry.npmjs.org/react-is
+[WARN] Tarball download average speed 15 KiB/s (size 1385 KiB) is below 50 KiB/s: https://registry.npmjs.org/@xterm/xterm/-/xterm-6.0.0.tgz (GET)
+Progress: resolved 1300, reused 216, downloaded 32, added 247
+[WARN] GET https://registry.npmjs.org/electron error (23). Will retry in 1 minute. 2 retries left.
+[WARN] GET https://registry.npmjs.org/date-fns/-/date-fns-4.4.0.tgz error (23). Will retry in 10 seconds. 3 retries left.
+Progress: resolved 1300, reused 216, downloaded 32, added 248
+[WARN] Tarball download average speed 19 KiB/s (size 148 KiB) is below 50 KiB/s: https://registry.npmjs.org/diff/-/diff-9.0.0.tgz (GET)
+Progress: resolved 1300, reused 216, downloaded 33, added 248
+Progress: resolved 1300, reused 216, downloaded 33, added 249
+[WARN] Tarball download average speed 43 KiB/s (size 317 KiB) is below 50 KiB/s: https://registry.npmjs.org/dompurify/-/dompurify-3.4.18.tgz (GET)
+Progress: resolved 1300, reused 216, downloaded 34, added 249
+Progress: resolved 1300, reused 216, downloaded 35, added 250
+Progress: resolved 1300, reused 216, downloaded 36, added 252
+[WARN] Tarball download average speed 40 KiB/s (size 137 KiB) is below 50 KiB/s: https://registry.npmjs.org/electron-updater/-/electron-updater-6.8.11.tgz (GET)
+Progress: resolved 1300, reused 216, downloaded 37, added 252
+Progress: resolved 1300, reused 216, downloaded 37, added 253
+[WARN] Request took 86745ms: https://registry.npmjs.org/playwright
+[WARN] GET https://registry.npmjs.org/ai/-/ai-7.0.176.tgz error (23). Will retry in 1 minute. 2 retries left.
+[WARN] GET https://registry.npmjs.org/playwright-core error (23). Will retry in 1 minute. 2 retries left.
+[WARN] GET https://registry.npmjs.org/@playwright%2Ftest error (23). Will retry in 1 minute. 1 retries left.
+[WARN] Request took 19860ms: https://registry.npmjs.org/electron
+[WARN] Request took 86688ms: https://registry.npmjs.org/@typescript-eslint%2Fscope-manager
+[WARN] Request took 92215ms: https://registry.npmjs.org/@typescript-eslint%2Futils
+[WARN] Request took 110071ms: https://registry.npmjs.org/wrangler
+[WARN] Tarball download average speed 16 KiB/s (size 1557 KiB) is below 50 KiB/s: https://registry.npmjs.org/date-fns/-/date-fns-4.4.0.tgz (GET)
+Progress: resolved 1300, reused 216, downloaded 38, added 253
+[WARN] Tarball download average speed 32 KiB/s (size 42 KiB) is below 50 KiB/s: https://registry.npmjs.org/ignore/-/ignore-7.0.16.tgz (GET)
+Progress: resolved 1300, reused 216, downloaded 39, added 253
+Progress: resolved 1300, reused 216, downloaded 40, added 255
+Progress: resolved 1300, reused 216, downloaded 41, added 256
+[WARN] GET https://registry.npmjs.org/@typescript-eslint%2Feslint-plugin error (23). Will retry in 1 minute. 1 retries left.
+[WARN] GET https://registry.npmjs.org/@typescript-eslint%2Fparser error (23). Will retry in 1 minute. 1 retries left.
+Progress: resolved 1300, reused 216, downloaded 42, added 258
+[WARN] GET https://registry.npmjs.org/@typescript-eslint%2Ftype-utils error (23). Will retry in 1 minute. 1 retries left.
+[WARN] GET https://registry.npmjs.org/@typescript-eslint%2Ftypes error (23). Will retry in 1 minute. 1 retries left.
+[WARN] GET https://registry.npmjs.org/@typescript-eslint%2Ftypescript-estree error (23). Will retry in 1 minute. 1 retries left.
+[WARN] Tarball download average speed 42 KiB/s (size 175 KiB) is below 50 KiB/s: https://registry.npmjs.org/jszip/-/jszip-3.10.2.tgz (GET)
+Progress: resolved 1300, reused 216, downloaded 43, added 258
+[WARN] GET https://registry.npmjs.org/@typescript-eslint%2Fvisitor-keys error (23). Will retry in 1 minute. 1 retries left.
+Progress: resolved 1300, reused 216, downloaded 43, added 259
+Progress: resolved 1300, reused 216, downloaded 44, added 260
+[WARN] Tarball download average speed 47 KiB/s (size 68 KiB) is below 50 KiB/s: https://registry.npmjs.org/ollama-ai-provider-v2/-/ollama-ai-provider-v2-4.1.0.tgz (GET)
+Progress: resolved 1300, reused 216, downloaded 45, added 260
+Progress: resolved 1300, reused 216, downloaded 46, added 262
+Progress: resolved 1300, reused 216, downloaded 47, added 262
+Progress: resolved 1300, reused 216, downloaded 47, added 263
+Progress: resolved 1300, reused 216, downloaded 48, added 264
+[WARN] GET https://registry.npmjs.org/@openrouter/ai-sdk-provider/-/ai-sdk-provider-3.1.0.tgz error (23). Will retry in 1 minute. 1 retries left.
+[WARN] Request took 59884ms: https://registry.npmjs.org/electron
+[WARN] GET https://registry.npmjs.org/framer-motion/-/framer-motion-14.14.0.tgz error (23). Will retry in 10 seconds. 3 retries left.
+[WARN] Request took 45155ms: https://registry.npmjs.org/@playwright%2Ftest
+[WARN] GET https://registry.npmjs.org/ai/-/ai-7.0.176.tgz error (ECONNRESET). Will retry in 1 minute. 1 retries left.
+[WARN] GET https://registry.npmjs.org/framer-motion/-/framer-motion-14.14.0.tgz error (ECONNRESET). Will retry in 1 minute. 2 retries left.
+[WARN] GET https://registry.npmjs.org/@typescript-eslint%2Futils error (unknown). Will retry in 10 seconds. 3 retries left.
+[WARN] GET https://registry.npmjs.org/@typescript-eslint%2Fscope-manager error (unknown). Will retry in 10 seconds. 3 retries left.
+[WARN] GET https://registry.npmjs.org/react-icons/-/react-icons-5.7.0.tgz error (ECONNRESET). Will retry in 10 seconds. 3 retries left.
+[WARN] GET https://registry.npmjs.org/playwright-core error (unknown). Will retry in 1 minute. 1 retries left.
+[WARN] GET https://registry.npmjs.org/@typescript-eslint%2Feslint-plugin error (ENOTFOUND). Will retry in 10 seconds. 3 retries left.
+[WARN] GET https://registry.npmjs.org/@typescript-eslint%2Fparser error (ENOTFOUND). Will retry in 10 seconds. 3 retries left.
+[WARN] GET https://registry.npmjs.org/@typescript-eslint%2Ftype-utils error (ENOTFOUND). Will retry in 10 seconds. 3 retries left.
+[WARN] GET https://registry.npmjs.org/@typescript-eslint%2Ftypes error (ENOTFOUND). Will retry in 10 seconds. 3 retries left.
+[WARN] GET https://registry.npmjs.org/@typescript-eslint%2Ftypescript-estree error (ENOTFOUND). Will retry in 10 seconds. 3 retries left.
+[WARN] GET https://registry.npmjs.org/@typescript-eslint%2Fvisitor-keys error (ENOTFOUND). Will retry in 10 seconds. 3 retries left.
+[WARN] GET https://registry.npmjs.org/react-resizable-panels/-/react-resizable-panels-4.24.0.tgz error (ENOTFOUND). Will retry in 10 seconds. 3 retries left.
+[WARN] GET https://registry.npmjs.org/@typescript-eslint%2Ftypescript-estree error (ECONNRESET). Will retry in 1 minute. 2 retries left.
+[WARN] GET https://registry.npmjs.org/react-icons/-/react-icons-5.7.0.tgz error (ECONNRESET). Will retry in 1 minute. 2 retries left.
+[WARN] GET https://registry.npmjs.org/@typescript-eslint%2Futils error (ECONNRESET). Will retry in 10 seconds. 3 retries left.
+[WARN] GET https://registry.npmjs.org/@typescript-eslint%2Fscope-manager error (ECONNRESET). Will retry in 10 seconds. 3 retries left.
+[WARN] Request took 26588ms: https://registry.npmjs.org/@typescript-eslint%2Ftype-utils
+[WARN] GET https://registry.npmjs.org/@typescript-eslint%2Ftypes error (ECONNRESET). Will retry in 1 minute. 2 retries left.
+[WARN] GET https://registry.npmjs.org/@typescript-eslint%2Feslint-plugin error (ECONNRESET). Will retry in 1 minute. 2 retries left.
+[WARN] Request took 30032ms: https://registry.npmjs.org/@typescript-eslint%2Fvisitor-keys
+[WARN] Tarball download average speed 38 KiB/s (size 689 KiB) is below 50 KiB/s: https://registry.npmjs.org/react-resizable-panels/-/react-resizable-panels-4.24.0.tgz (GET)
+Progress: resolved 1300, reused 216, downloaded 49, added 264
+Progress: resolved 1300, reused 216, downloaded 49, added 265
+Progress: resolved 1300, reused 216, downloaded 50, added 265
+Progress: resolved 1300, reused 216, downloaded 50, added 266
+[WARN] GET https://registry.npmjs.org/-/npm/v1/attestations/@typescript-eslint/visitor-keys@8.73.0 error (ECONNRESET). Will retry in 10 seconds. 3 retries left.
+Progress: resolved 1300, reused 216, downloaded 51, added 266
+Progress: resolved 1300, reused 216, downloaded 51, added 267
+Progress: resolved 1300, reused 216, downloaded 52, added 268
+Progress: resolved 1300, reused 216, downloaded 53, added 268
+Progress: resolved 1300, reused 216, downloaded 53, added 269
+Progress: resolved 1300, reused 216, downloaded 54, added 270
+[WARN] Tarball download average speed 42 KiB/s (size 187 KiB) is below 50 KiB/s: https://registry.npmjs.org/shiki/-/shiki-4.6.0.tgz (GET)
+Progress: resolved 1300, reused 216, downloaded 55, added 270
+Progress: resolved 1300, reused 216, downloaded 55, added 271
+[WARN] Tarball download average speed 34 KiB/s (size 113 KiB) is below 50 KiB/s: https://registry.npmjs.org/vite-plugin-node-polyfills/-/vite-plugin-node-polyfills-0.28.0.tgz (GET)
+Progress: resolved 1300, reused 216, downloaded 56, added 271
+Progress: resolved 1300, reused 216, downloaded 56, added 272
+[WARN] Request took 64700ms: https://registry.npmjs.org/@typescript-eslint%2Fparser
+[WARN] Request took 67190ms: https://registry.npmjs.org/@typescript-eslint%2Futils
+[WARN] Request took 68584ms: https://registry.npmjs.org/@typescript-eslint%2Fscope-manager
+[WARN] Request took 62802ms: https://registry.npmjs.org/@typescript-eslint%2Fvisitor-keys
+Progress: resolved 1300, reused 216, downloaded 57, added 272
+Progress: resolved 1300, reused 216, downloaded 57, added 273
+Progress: resolved 1300, reused 216, downloaded 58, added 273
+Progress: resolved 1300, reused 216, downloaded 59, added 275
+Progress: resolved 1300, reused 216, downloaded 60, added 275
+Progress: resolved 1300, reused 216, downloaded 60, added 276
+[WARN] Request took 143064ms: https://registry.npmjs.org/@typescript-eslint%2Ftypescript-estree
+[WARN] Tarball download average speed 23 KiB/s (size 1115 KiB) is below 50 KiB/s: https://registry.npmjs.org/zod/-/zod-4.6.7.tgz (GET)
+Progress: resolved 1300, reused 216, downloaded 61, added 276
+Progress: resolved 1300, reused 216, downloaded 61, added 277
+[WARN] Tarball download average speed 26 KiB/s (size 2244 KiB) is below 50 KiB/s: https://registry.npmjs.org/framer-motion/-/framer-motion-14.14.0.tgz (GET)
+[WARN] Tarball download average speed 44 KiB/s (size 1166 KiB) is below 50 KiB/s: https://registry.npmjs.org/@cloudflare/vite-plugin/-/vite-plugin-1.70.0.tgz (GET)
+Progress: resolved 1300, reused 216, downloaded 62, added 277
+Progress: resolved 1300, reused 216, downloaded 64, added 280
+[WARN] Request took 151748ms: https://registry.npmjs.org/@typescript-eslint%2Feslint-plugin
+Progress: resolved 1300, reused 216, downloaded 65, added 281
+[WARN] Tarball download average speed 32 KiB/s (size 69 KiB) is below 50 KiB/s: https://registry.npmjs.org/@testing-library/user-event/-/user-event-14.6.12.tgz (GET)
+Progress: resolved 1300, reused 216, downloaded 66, added 281
+[WARN] Tarball download average speed 27 KiB/s (size 61 KiB) is below 50 KiB/s: https://registry.npmjs.org/@testing-library/jest-dom/-/jest-dom-7.0.1.tgz (GET)
+Progress: resolved 1300, reused 216, downloaded 69, added 285
+Progress: resolved 1300, reused 216, downloaded 70, added 285
+[WARN] Tarball download average speed 10 KiB/s (size 14 KiB) is below 50 KiB/s: https://registry.npmjs.org/@vitejs/plugin-react/-/plugin-react-6.3.0.tgz (GET)
+Progress: resolved 1300, reused 216, downloaded 71, added 287
+Progress: resolved 1300, reused 216, downloaded 72, added 288
+Progress: resolved 1300, reused 216, downloaded 74, added 290
+Progress: resolved 1300, reused 216, downloaded 75, added 291
+Progress: resolved 1300, reused 216, downloaded 76, added 291
+Progress: resolved 1300, reused 216, downloaded 76, added 292
+Progress: resolved 1300, reused 216, downloaded 77, added 292
+[WARN] Tarball download average speed 27 KiB/s (size 205 KiB) is below 50 KiB/s: https://registry.npmjs.org/electron/-/electron-45.3.4.tgz (GET)
+Progress: resolved 1300, reused 216, downloaded 79, added 295
+Progress: resolved 1300, reused 216, downloaded 80, added 296
+[WARN] Tarball download average speed 28 KiB/s (size 357 KiB) is below 50 KiB/s: https://registry.npmjs.org/typescript/-/typescript-7.0.2.tgz (GET)
+Progress: resolved 1300, reused 216, downloaded 81, added 296
+Progress: resolved 1300, reused 216, downloaded 82, added 298
+Progress: resolved 1300, reused 216, downloaded 83, added 298
+Progress: resolved 1300, reused 216, downloaded 83, added 299
+Progress: resolved 1300, reused 216, downloaded 84, added 299
+Progress: resolved 1300, reused 216, downloaded 85, added 301
+Progress: resolved 1300, reused 216, downloaded 86, added 302
+[WARN] Tarball download average speed 40 KiB/s (size 209 KiB) is below 50 KiB/s: https://registry.npmjs.org/sharp/-/sharp-0.35.5.tgz (GET)
+Progress: resolved 1300, reused 216, downloaded 88, added 304
+[WARN] Request took 48002ms: https://registry.npmjs.org/@typescript-eslint%2Ftypescript-estree
+[WARN] Tarball download average speed 44 KiB/s (size 250 KiB) is below 50 KiB/s: https://registry.npmjs.org/web-vitals/-/web-vitals-6.2.3.tgz (GET)
+Progress: resolved 1300, reused 216, downloaded 89, added 304
+Progress: resolved 1300, reused 216, downloaded 89, added 305
+Progress: resolved 1300, reused 216, downloaded 90, added 305
+Progress: resolved 1300, reused 216, downloaded 93, added 309
+Progress: resolved 1300, reused 216, downloaded 94, added 309
+[WARN] Tarball download average speed 22 KiB/s (size 592 KiB) is below 50 KiB/s: https://registry.npmjs.org/ripgrep/-/ripgrep-0.3.1.tgz (GET)
+Progress: resolved 1300, reused 216, downloaded 99, added 314
+[WARN] Tarball download average speed 46 KiB/s (size 57 KiB) is below 50 KiB/s: https://registry.npmjs.org/@lezer/common/-/common-1.5.5.tgz (GET)
+Progress: resolved 1300, reused 216, downloaded 100, added 316
+Progress: resolved 1300, reused 216, downloaded 102, added 318
+Progress: resolved 1300, reused 216, downloaded 104, added 320
+Progress: resolved 1300, reused 216, downloaded 106, added 322
+Progress: resolved 1300, reused 216, downloaded 108, added 324
+[WARN] GET https://registry.npmjs.org/react-icons/-/react-icons-5.7.0.tgz error (23). Will retry in 1 minute. 1 retries left.
+Progress: resolved 1300, reused 216, downloaded 110, added 325
+[WARN] Tarball download average speed 45 KiB/s (size 431 KiB) is below 50 KiB/s: https://registry.npmjs.org/@ai-sdk/provider-utils/-/provider-utils-5.0.82.tgz (GET)
+Progress: resolved 1300, reused 216, downloaded 113, added 329
+Progress: resolved 1300, reused 216, downloaded 115, added 331
+Progress: resolved 1300, reused 216, downloaded 120, added 336
+Progress: resolved 1300, reused 216, downloaded 123, added 339
+Progress: resolved 1300, reused 216, downloaded 135, added 351
+Progress: resolved 1300, reused 216, downloaded 137, added 353
+Progress: resolved 1300, reused 216, downloaded 140, added 356
+Progress: resolved 1300, reused 216, downloaded 142, added 358
+[WARN] Tarball download average speed 42 KiB/s (size 222 KiB) is below 50 KiB/s: https://registry.npmjs.org/@ai-sdk/gateway/-/gateway-4.0.149.tgz (GET)
+Progress: resolved 1300, reused 216, downloaded 143, added 358
+Progress: resolved 1300, reused 216, downloaded 144, added 359
+Progress: resolved 1300, reused 216, downloaded 146, added 362
+[WARN] Tarball download average speed 47 KiB/s (size 222 KiB) is below 50 KiB/s: https://registry.npmjs.org/js-yaml/-/js-yaml-4.3.2.tgz (GET)
+Progress: resolved 1300, reused 216, downloaded 152, added 368
+Progress: resolved 1300, reused 216, downloaded 155, added 371
+Progress: resolved 1300, reused 216, downloaded 156, added 372
+Progress: resolved 1300, reused 216, downloaded 157, added 373
+Progress: resolved 1300, reused 216, downloaded 158, added 374
+Progress: resolved 1300, reused 216, downloaded 160, added 376
+Progress: resolved 1300, reused 216, downloaded 161, added 377
+[WARN] Request took 20761ms: https://registry.npmjs.org/@typescript-eslint%2Ftypes
+✓ Lockfile passes supply-chain policies (1475 entries in 31m 46.7s)
+Progress: resolved 1300, reused 216, downloaded 162, added 378
+[23] The operation was aborted due to timeout
+
+TimeoutError: The operation was aborted due to timeout
+    at new DOMException (node:internal/per_context/domexception:76:18)
+    at Timeout._onTimeout (node:internal/abort_controller:210:9)
+    at listOnTimeout (node:internal/timers:685:17)
+    at process.processTimers (node:internal/timers:618:7)
+[WARN] GET https://registry.npmjs.org/motion-dom/-/motion-dom-14.14.0.tgz error (UND_ERR_DESTROYED). Will retry in 10 seconds. 3 retries left.
+[WARN] GET https://registry.npmjs.org/@ai-sdk/provider-utils/-/provider-utils-5.0.81.tgz error (UND_ERR_DESTROYED). Will retry in 10 seconds. 3 retries left.

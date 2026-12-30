@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Bloom — Website builder</title><link rel="icon" href="logo.svg"><link rel="stylesheet" href="style.css"></head>
+<body>
+<div id="home">
+<header><a class="brand" href="/"><img src="logo.svg" alt="">Bloom</a>
+<nav><button id="projects">My projects</button><a href="#templates">Templates</a><button id="help">How it works</button></nav>
+<div id="account"></div><button id="menu" aria-label="Menu" data-i="menu"></button></header>
+<main>
+<section id="hero">
+<h1>What will you build today?</h1>
+<p>Turn your ideas into websites and apps by chatting with AI.</p>
+<form id="composer">
+<textarea id="prompt" aria-label="Describe your app" placeholder="Ask Bloom to create a website for..." maxlength="6000" required></textarea>
+<div class="tools"><button type="button" id="attach" title="Add a text brief" data-i="plus" aria-label="Add text file"></button><input hidden type="file" accept=".txt,.md,.csv,.json" id="file">
+<button type="button" id="mode" data-i="spark">Build <span data-i="down"></span></button>
+<div id="modes" hidden><button type="button" data-i="spark">Build</button><button type="button" data-i="list">Plan</button></div>
+<button type="button" id="mic" title="Dictate" aria-label="Dictate" data-i="mic"></button><button class="dark" aria-label="Submit prompt" data-i="up"></button></div>
+</form>
+<div id="ideas"></div>
+</section>
+<section id="templates"><div class="row"><h2>Start with a template</h2><button id="all">View all <span data-i="right"></span></button></div><div id="grid"></div></section>
+</main></div>
+<section hidden id="editor">
+<header><button id="back" data-i="left">Home</button><input id="title" aria-label="Project name" maxlength="70"><div id="views"><button class="active">Preview</button><button>Mobile</button><button>Code</button></div><button id="save">Save</button><button class="dark" id="download" data-i="download">Export</button></header>
+<div id="work"><aside><h2 id="engine"></h2><div id="messages"></div><form id="edit"><textarea required id="instruction" aria-label="Changes" maxlength="6000"></textarea><button class="dark">Apply changes</button></form></aside><iframe sandbox="allow-scripts" title="Preview"></iframe><textarea hidden id="code" spellcheck="false" aria-label="HTML editor"></textarea></div></section>
+<dialog><button id="close" aria-label="Close" data-i="x"></button><div id="content"></div></dialog><div id="toast" hidden role="status"></div><script type="module" src="app.js"></script></body></html>
